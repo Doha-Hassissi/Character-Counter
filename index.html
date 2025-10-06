@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- lien icone -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+    <title>Character Counter</title>
+</head>
+<body>
+    <!-- headr -->
+    <header>
+        <nav>
+        <i class="fa-regular  fa-face-smile icone"></i>
+        <h2>Character Counter</h2>
+        </nav>
+        <i class="fa-regular fa-sun iconesun"></i>
+    </header>
+    <!-- title -->
+    <div class="title">
+    <h1>Analyse your text</h1>
+    <h2>in real-time</h2>
+    </div>
+    <!-- input -->
+     <input type="text"placeholder="start typing here...(or paste your text)" class="textinput">
+     <!-- exclude space limit character -->
+     <div class="modifiertext">
+     <input type="checkbox" class="excludespace"> Exclude Spaces
+     <input type="checkbox" class="characterlimit">Set Character Limit
+     </div>
+     <span class="readingtime">Approx,reading time; 1 minutes</span>
+     <!-- count character-word-sentence -->
+     <div class="cart">
+        <div class="totalcharacter">
+            <span class="spantotal">0</span>
+            <p>Total Character</p>
+        </div>
+        <div class="wordcount">
+            <span class="spanwords">0</span>
+            <p>Word Count</p>
+        </div>
+        <div class="sentencecount">
+            <span class="spansentence">0</span>
+            <p>Sentence Count</p>
+        </div>
+     </div>
+     <!-- Letter Density -->
+     
+        <h3>Letter Density</h3>
+        <div class="density-container">
+        </div>
+        <!-- more Letter Density
+        <button class="seemore">See More</button> -->
+     
+     <script src="main.js"></script>
+</body>
+</html>

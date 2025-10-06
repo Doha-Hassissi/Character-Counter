@@ -1,0 +1,139 @@
+header {
+  display: flex;                  
+  align-items: center;           
+  justify-content: space-between; 
+  padding: 10px 20px;
+}
+
+header nav {
+  display: flex;         
+  align-items: center;
+  gap: 10px;            
+}
+
+.icone {
+  font-size: 30px;
+}
+
+header h2 {
+  margin: 0;
+}
+
+.iconesun {
+  font-size: 30px;
+  color: rgb(255, 183, 0);
+  cursor: pointer;       
+}
+
+.title{
+    text-align: center;
+}
+.title h1{
+    margin-bottom: 1px;
+}
+.title h2{
+    margin-top: 0;
+}
+
+.textinput {
+  width: 100%;
+  max-width: 700px;
+  height: 100px;
+  border-radius: 15px;
+  margin: 20px auto;
+  display: block;
+  border: 1px solid rgb(110, 110, 110);
+  box-shadow: 1px 8px 15px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+}
+
+.textinput::placeholder {
+  position: relative;
+  top: -40px; 
+}
+
+.modifiertext{
+  margin: 20px auto;  
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1px;
+}
+
+.readingtime{
+  margin: 20px auto;  
+  display: flex;
+  justify-content: center;
+  margin-top: 0;
+}
+.cart{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+ .totalcharacter, .wordcount, .sentencecount {
+  border-radius: 20px;
+  width: 250px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;      
+  font-size: 20px;
+  color: #fff;
+}
+
+.totalcharacter {
+  background-color: rgb(175, 95, 249);
+}
+
+.wordcount {
+  background-color: rgb(255, 165, 46);
+}
+
+.sentencecount {
+  background-color: rgb(255, 112, 72);
+}
+
+.density-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.letter-bar {
+  width: 60px;
+  height: 20px;
+  background-color: #eee;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 20px;
+  font-size: 13px;
+  color: #333;
+  transition: background-color 0.3s;
+}
+
+
+h3{
+  display: flex;
+  justify-content: center;
+}
+.seemore{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+input[type="range"] {
+  width: 100%;   
+  max-width: 500px; 
+  height: 8px;   
+}
+
+
+.dark-mode {
+  background-color: #121212; 
+  color: #e6e6e6;          
+}
